@@ -26,7 +26,7 @@ Notes and projects covering software engineering, business analysis, systems eng
 - Ansible: Up and Running, 3rd edition, by Bas Meijer, Lorin Hochstein, and René Moser. ([catalogue](https://www.oreilly.com/library/view/ansible-up-and/9781098109141/))
 - Podman in Action, by Daniel Walsh. ([catalogue](https://www.manning.com/books/podman-in-action))
 - Observability Engineering, 2nd edition, by Charity Majors, Liz Fong-Jones, and George Miranda. ([catalogue](https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/)) :anchor:
-- Computer Networks, 6th edition, by Andrew Tanenbaum and David Wetherall
+- Computer Networks, 6th edition, by Andrew Tanenbaum and David Wetherall ([catalogue](https://www.pearson.com/en-us/subject-catalog/p/computer-networks/P200000003188/9780137523214))
 ---
 ## Data and AI Engineering
 

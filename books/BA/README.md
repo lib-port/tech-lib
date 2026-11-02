@@ -9,3 +9,4 @@ These notes cover [Business Analysis](https://shop.bcs.org/page/detail/business-
 - [Chapter 4: The Business Analysis Service Framework](Chapter%204%20-%20The%20Business%20Analysis%20Service%20Framework.md)
 - [Chapter 5: Investigating the Business Situation](Chapter%205%20-%20Investigating%20the%20Business%20Situation.md)
 - [Chapter 6: Analysing and Managing Stakeholders](Chapter%206%20-%20Analysing%20and%20Managing%20Stakeholders.md)
+- [Chapter 7: Improving Business Services and Processes](Chapter%207%20-%20Improving%20Business%20Services%20and%20Processes.md)
