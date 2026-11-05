@@ -11,4 +11,5 @@ These notes cover [Business Analysis](https://shop.bcs.org/page/detail/business-
 - [Chapter 6: Analysing and Managing Stakeholders](Chapter%206%20-%20Analysing%20and%20Managing%20Stakeholders.md)
 - [Chapter 7: Improving Business Services and Processes](Chapter%207%20-%20Improving%20Business%20Services%20and%20Processes.md)
 - [Chapter 8: Defining the Solution](Chapter%208%20-%20Defining%20the%20Solution.md)
-- [Chapter 9 - Making the Business Case](Chapter%209%20-%20Making%20the%20Business%20Case.md)
+- [Chapter 9: Making the Business Case](Chapter%209%20-%20Making%20the%20Business%20Case.md)
+- [Chapter 10: Establishing the Requirements](Chapter%2010%20-%20Establishing%20the%20Requirements.md)
