@@ -13,3 +13,4 @@ These notes cover [Business Analysis](https://shop.bcs.org/page/detail/business-
 - [Chapter 8: Defining the Solution](Chapter%208%20-%20Defining%20the%20Solution.md)
 - [Chapter 9: Making the Business Case](Chapter%209%20-%20Making%20the%20Business%20Case.md)
 - [Chapter 10: Establishing the Requirements](Chapter%2010%20-%20Establishing%20the%20Requirements.md)
+- [Chapter 11: Documenting and Modelling Requirements](Chapter%2011%20-%20Documenting%20and%20Modelling%20Requirements.md)
