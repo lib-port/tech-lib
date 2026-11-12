@@ -1,2 +1,6 @@
 # *Agile and Business Analysis* Book Notes
 
+These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail/?k=9781780176178), by Lynda Girvan and Debra Paul. The book shows how to apply Agile principles and techniques to business analysis and organisational change. The practical guide helps analysts put customer needs at the centre of their work and support the delivery of valuable solutions through iterative development.
+
+## Notes
+- [Chapter 1: Business Analysis in Agile Environments](Chapter%201%20-%20Business%20Analysis%20in%20Agile%20Environments.md)
