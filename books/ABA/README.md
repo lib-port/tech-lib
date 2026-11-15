@@ -6,3 +6,4 @@ These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail
 - [Chapter 1: Business Analysis in Agile Environments](Chapter%201%20-%20Business%20Analysis%20in%20Agile%20Environments.md)
 - [Chapter 2: Agile Philosophy and Principles](Chapter%202%20-%20Agile%20Philosophy%20and%20Principles.md)
 - [Chapter 3: Analysing the Enterprise](Chapter%203%20-%20Analysing%20the%20Enterprise.md)
+- [Chapter 4: Adopting an Agile Mindset](Chapter%204%20-%20Adopting%20an%20Agile%20Mindset.md)
