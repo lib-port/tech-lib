@@ -8,3 +8,4 @@ These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail
 - [Chapter 3: Analysing the Enterprise](Chapter%203%20-%20Analysing%20the%20Enterprise.md)
 - [Chapter 4: Adopting an Agile Mindset](Chapter%204%20-%20Adopting%20an%20Agile%20Mindset.md)
 - [Chapter 5: Understanding Agile Methods and Frameworks](Chapter%205%20-%20Understanding%20Agile%20Methods%20and%20Frameworks.md)
+- [Chapter 6: Modelling the Business Context](Chapter%206%20-%20Modelling%20the%20Business%20Context.md)
