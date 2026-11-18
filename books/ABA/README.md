@@ -10,3 +10,4 @@ These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail
 - [Chapter 5: Understanding Agile Methods and Frameworks](Chapter%205%20-%20Understanding%20Agile%20Methods%20and%20Frameworks.md)
 - [Chapter 6: Modelling the Business Context](Chapter%206%20-%20Modelling%20the%20Business%20Context.md)
 - [Chapter 7: Working with Stakeholders and Roles](Chapter%207%20-%20Working%20with%20Stakeholders%20and%20Roles.md)
+- [Chapter 8: Decomposing Goal](Chapter%208%20-%20Decomposing%20Goal.md)

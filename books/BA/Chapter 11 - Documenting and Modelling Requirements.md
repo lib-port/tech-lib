@@ -1,164 +1,145 @@
 # Chapter 11: Documenting and Modelling Requirements
 
-Requirements define what a business solution should provide, how well it should perform, and the constraints it must satisfy. A stakeholder's request is a candidate requirement, subject to analysis before inclusion. Requirements can concern software, processes, people, organisational arrangements, or outsourced services.
+Requirements define what a business solution needs to provide. Clear documentation helps stakeholders agree on those needs, supports development and testing, and preserves the reasoning behind decisions. Acceptance criteria establish whether the required outcomes have been delivered. After implementation, requirements records support maintenance and the assessment of business benefits.
 
-Poorly defined requirements can produce solutions that function correctly but fail to meet business needs. Common problems include ambiguity, omissions, duplication, conflicts, inconsistent detail, and premature commitment to a particular technical solution. Stakeholders may also assume shared knowledge that has never been established. Effective requirements work combines investigation, analytical judgement, and clear communication.
+Text and models provide complementary views. Text describes individual needs and their context. Models clarify scope, behaviour, data, and relationships. Each model represents a particular perspective, so constructing and comparing models can expose omissions, contradictions, and unanswered questions.
 
-## A flexible requirements framework
+## Choosing the documentation approach
 
-Requirements engineering provides five connected activities for establishing a dependable understanding of business needs.
+The appropriate format and level of detail depend on the development approach, requirement type, and project circumstances. Requirements catalogues, user stories, business process models, use case models, and data models serve different purposes and can be combined.
 
-| Activity | Purpose |
+Linear approaches generally establish an agreed requirements baseline before design, development, or purchase. Requirements are reviewed and maintained as changes occur. Agile approaches outline needs early and refine them through discussion and successive iterations. Even an outline needs sufficient clarity to support prioritisation, planning, and development.
+
+Progressive elaboration can reduce the effort spent specifying features that later change. However, attention to individual features can obscure business objectives, encourage uncontrolled scope growth, and weaken traceability. Documentation needs to preserve the wider context and remain useful for subsequent maintenance.
+
+Detail should reflect the analysis stage, delivery method, and priority. A deferred requirement rarely needs immediate specification. Bespoke development may require fuller definitions than an evaluation of packaged software. Premature precision can introduce assumptions that later require correction.
+
+## Requirements catalogues
+
+A requirements catalogue organises individual requirements and records their business context. Its fields are selected according to need rather than completed automatically.
+
+| Information | Purpose |
 | --- | --- |
-| Elicitation | Draws out requirements and uncovers information that stakeholders may struggle to express. |
-| Analysis | Clarifies requirements, removes duplication, resolves conflicts, assesses feasibility, and establishes priorities. |
-| Documentation | Records requirements through prose and models at an appropriate level of detail. |
-| Validation | Checks that requirements meet the necessary quality standard. |
-| Management | Controls changes and maintains links between requirements, their sources, and related work. |
+| Identifier, name, and description | Establish a unique reference and explain what is required. |
+| Source, owner, and author | Distinguish the information source, authorised business decision-maker, and documenting analyst. |
+| Type, priority, business area, and stakeholders | Classify the requirement and identify its importance and interested parties. |
+| Rationale and acceptance criteria | Explain the business justification and conditions for acceptance. |
+| Related requirements and documents | Preserve dependencies, constraints, and supporting evidence. |
+| Comments, resolution, and version history | Record questions, decisions, changes, and their reasons. |
 
-These activities interact throughout the work. Analysis exposes gaps that require further elicitation. Validation can reveal errors that require renewed analysis. Documentation and management support this continuing process.
+Descriptions can identify an actor or system, an action, and an object. For example, a receptionist shall be able to view a customer's name, address, and telephone number. Using 'shall' can distinguish required behaviour from priority labels such as 'must' or 'should'.
 
-The framework applies to linear, incremental, and Agile development. Its application depends on organisational standards, project risks, solution complexity, and delivery arrangements. A strategically important legacy replacement may require extensive definition before development. An evolving product may begin with outline requirements in a backlog of potential work, with selected items elaborated when needed.
+Functional requirements may be linked to non-functional constraints, including security, usability, and response times. Acceptance criteria need enough precision for business representatives to determine whether delivery satisfies the requirement.
 
-The depth of definition also varies within a project. Straightforward features can be clarified through discussion, while complex rules may need models and detailed analysis. Distributed or outsourced teams may require more explicit documentation to maintain shared understanding. Flexibility concerns how the activities are performed, rather than whether they are needed.
+The source supplies information, while the owner has authority to approve the requirement. Recording these roles separately helps resolve questions and preserves accountability when priorities or interpretations change.
 
-An iteration is a defined period of work, sometimes called a sprint. An increment is a partial product ready for release into a live or test environment. Incremental delivery can therefore involve repeated iterations of requirements analysis and development.
+An initial record may contain only an identifier, name, description, source, and author. Analysis adds ownership, priority, relationships, and supporting references as needed. Resolution records whether a requirement is implemented, deferred, merged, or dropped. Version history preserves subsequent changes.
 
-High-level requirements provide direction under every approach. Complex business rules or access restrictions may still need early detail in an Agile project. Purchased software requires enough definition to assess its fit with business needs and identify necessary customisation. Every approach also needs to preserve the coherence of the overall solution.
+Requirements distinguish business needs from implementation choices. A request for a customer database names a possible solution. Specifying the information and capabilities needed describes the underlying requirement. Modelling, prototyping, and further discussion can establish details that stakeholders cannot yet define.
 
-## Direction and responsibilities
+## User stories
 
-A project needs a clear intended outcome and agreed boundaries. Terms of reference or a project initiation document can establish objectives, scope, constraints, authority, and resources. Dependencies, assumptions, and external influences may also require explicit treatment. This shared context helps prevent uncontrolled expansion of scope.
+A user story briefly identifies a role, the capability required, and its purpose. For example, a registered customer needs to view previous orders to track delivery. Stories are particularly useful for functional requirements and collaborative development. They provide a starting point for discussion rather than a complete specification.
 
-The sponsor provides resources, authorises the work, resolves escalated conflicts, accepts deliverables, and remains accountable for the intended business benefits. A product owner maintains the backlog, sets priorities, and makes product decisions on behalf of the organisation. Domain experts contribute specialist knowledge, while business staff explain current operations, difficulties, and practical needs. Managers and specialists may help define requirements such as data retention. Customer research can supplement staff accounts of customer needs.
+The three Cs describe their development:
 
-Business analysts lead the investigation and definition of requirements. Their role includes finding root causes, exploring exceptions, and selecting suitable techniques. Project managers coordinate delivery within agreed constraints. Developers assess technical feasibility and build the software. Testers identify defects and check expected behaviour, although testing cannot guarantee an error-free product. Architects help maintain consistency with organisational and technical standards.
+- Card: a concise record captures the essential need.
+- Conversation: discussion explores details and develops shared understanding.
+- Confirmation: acceptance criteria establish whether the goal has been achieved.
 
-Roles may overlap, but requirements analysis still needs specialist skills. External experts can provide fresh perspectives while lacking knowledge of local culture or practices. Knowledge transfer helps retain their contribution after an engagement ends.
+A product backlog holds stories, usually in priority order, for selection into iterations. Story points estimate relative effort by comparing the size and complexity of work with other stories, including completed work.
 
-## Requirement types and relationships
+Acceptance criteria make broad goals testable. For order viewing, they might restrict access to registered customers, limit each customer's view to their own orders, and specify the delivery information displayed.
 
-Four main types organise requirements and help reveal omissions.
+Large or compound stories, often called epics, can be divided into smaller stories for prioritisation and development. Some epics represent business goals requiring changes to people, organisation, processes, and technology. Non-functional requirements, particularly security constraints, may need more precise definitions than the story format provides.
 
-| Type | Scope |
+## Use cases and functional scope
+
+Use case models connect external actors with the capabilities they need. A context diagram first treats the solution as a single unit, showing its business environment and major interactions. Actors may be people, organisations, or external systems.
+
+Business use cases describe capabilities across the business solution, including manual work and activities partly supported by software. System use cases identify the functions provided by a software system. Recording a customer, for example, can involve accepting, validating, and storing customer details.
+
+In Unified Modeling Language (UML), actors appear outside a system boundary, while use cases appear as named ovals inside it. Association lines connect actors to the functions they use. Use case names usually combine a verb and noun, such as 'Register customer'. The boundary helps establish what falls within the system's scope.
+
+An outline use case description records the actor, name and identifier, goal, main actions, and exceptions. A detailed description also identifies the triggering event, preconditions, postconditions, main success sequence, alternative flows, priority, and expected frequency or volume. Relevant security and performance requirements can be attached.
+
+Preconditions describe what must already be true before an interaction begins. Postconditions describe the resulting state. For registration, an administrator may need to be logged in and authorised, while successful completion leaves a new customer registered. A time event can also trigger system behaviour.
+
+Alternative flows describe different outcomes or conditions. Customer registration might encounter an existing record, missing contact details, or incorrect information. These paths need clear links to the main sequence. Activity diagrams can clarify processing, while decision tables can express combinations of conditions and actions.
+
+Shared behaviour can be defined once through an `<<include>>` relationship. Several order functions might include identity confirmation. The arrow points towards the included use case. An `<<extend>>` relationship connects additional behaviour, such as accepting an order for unavailable stock, to the use case it extends. Its arrow points towards the original use case. An extension may be delivered later if its priority permits.
+
+Use case diagrams describe capabilities and participation. They do not show processing order. Models also require sound information and consistent interpretation of notation. Collaborative development and familiar business terminology help stakeholders identify errors.
+
+## Entity relationship models
+
+Data models define the information a solution must hold and the rules connecting it. They support business analysis, database design, and evaluation of packaged software.
+
+An entity is a category about which information is required, such as Customer, Order, or Booking. An entity occurrence is a particular instance. Attributes describe its data, such as an order number or placement date. A key is an attribute, or combination of attributes, that uniquely identifies an occurrence. Detailed definitions can be held in a data dictionary to keep diagrams readable.
+
+In a relational database, entity types typically correspond to tables, occurrences to records, and attributes to fields. Interviews, existing reports, observations, and information needs help establish these definitions.
+
+Relationships express business connections. Cardinality identifies whether they are one to one, one to many, or many to many. Optionality establishes whether participation is required. Both directions need analysis. A customer may exist without an order, while every order must belong to a customer. A different business rule could require every customer to have placed at least one order.
+
+Fully mandatory relationships require participation on both sides, as when every order contains an order line and every line belongs to an order. Fully optional relationships permit independent existence, as when calls need not produce orders and orders need not originate from calls.
+
+Many-to-many relationships are usually resolved through a link entity. Assignment connects employees and projects, with each assignment belonging to one employee and one project. It can also hold assignment dates or duration. Similarly, Order line connects orders and products. This exposes information that the original relationship might conceal.
+
+Resolving the relationship also supports database implementation, since most database management systems do not directly support the original many-to-many structure. Each new connection becomes one to many.
+
+Relationship names clarify meaning in both directions. Exclusive relationships permit one alternative while excluding others, such as an employee assigned to either an office or a sales region.
+
+Notation varies. Ellis-Barker notation uses rounded entity boxes, crow's feet for many, and solid or dotted line sections for mandatory or optional participation. Other conventions use bars and circles. The underlying business rules require the same precision.
+
+## Class models
+
+A UML class model describes categories of objects, their attributes, operations, and associations. A class provides a shared definition, while an object is an individual instance with its own values. Order is a class, and a particular customer's order is an object.
+
+A class rectangle commonly has sections for its name, attributes, and operations. Operations describe available behaviour, such as updating an order's fulfilment date. A method defines the processing that implements an operation. Encapsulation allows other objects to request operations without depending on the internal data structure.
+
+Associations connect classes. Multiplicity states the permitted minimum and maximum number of related instances.
+
+| Multiplicity | Meaning |
 | --- | --- |
-| General | Business objectives, budgets, timescales, policies, continuity, legal obligations, branding, culture, and language. |
-| Technical | Organisational standards and constraints for hardware, software, information exchange, and internet services. |
-| Functional | Capabilities such as entering, maintaining, processing, retrieving, and reporting information. |
-| Non-functional | Quality and service expectations, including performance, security, availability, usability, accessibility, and capacity. |
+| `1` or `1..1` | Exactly one |
+| `0..1` | Zero or one |
+| `*` or `0..*` | Zero or more |
+| `1..*` | One or more |
+| `1..20` | Between one and twenty |
 
-General requirements can apply across projects or programs. Policies on sustainability and inclusion, for example, can create specific requirements for information handling and access. Technical requirements establish the infrastructure within which a solution must operate.
+These values express business rules. Requiring one or more orders per customer differs from allowing a customer with none. A specified upper limit can express a restriction such as a maximum number of project allocations.
 
-Business continuity requirements address both prevention and incident management. Risk assessment identifies ways to reduce disruption, while contingency planning establishes responses when disruption occurs. These requirements may lead to backup arrangements or duplicated operations. Branding and language policies also influence practical details, such as consistent presentation, supported languages, and translation arrangements across customer communications and systems.
+Class models permit many-to-many associations. A manager may oversee several projects, and a project may have several managers over time. Optional participation allows newly appointed managers without projects and projects awaiting assignment. The intended time perspective needs to be clear.
 
-Functional requirements describe capabilities that may be delivered through software or changes to work practices. A process change may meet a need more economically than a new software feature.
+An association class holds information about a relationship. Assignment might record a project manager's start and finish dates on a project. If the same manager can leave and later return, separate assignment periods require Assignment to become an independent class capable of recording repeated pairings.
 
-Requirements form a hierarchy linked to organisational strategy, objectives, and performance measures. A broad obligation to protect personal information can generate requirements for maintaining customer records, restricting access, retaining information, and recovering lost data. Some quality requirements apply to one function, while others apply across the solution.
+Generalisation places common features in a broader class. Subclasses inherit those features and add specialised details. OfficeEmployee and SalesPerson might inherit identification and employment details from Employee while retaining different attributes and associations. Some associations apply to all employees, while others apply only to a subclass.
 
-These connections establish traceability: an explanation of where a requirement came from and how it relates to other needs. Traceability supports prioritisation and change assessment. A change to one requirement may affect several others, so its wider consequences and costs need consideration.
+## Checking consistency
 
-## Quality, interfaces, and transition
+Use case, process, and data models describe different views of the same solution and need to align. Cross-checking can reveal functions without supporting data, process tasks without software support, or information that is recorded but never used.
 
-Non-functional requirements need precise definition because a solution can provide the requested features while remaining unusable, insecure, or unable to handle demand.
+A CRUD matrix compares functions, events, or processes with entities or classes. Each entry identifies whether the activity creates, reads, updates, or deletes the data. Missing operations prompt investigation. A customer record might lack an update function, or a Complaint class might have no supporting processes.
 
-- Performance specifies acceptable processing and response times under stated conditions. A maximum transaction time is testable, while a request for fast processing is not sufficiently precise. Normal and peak workloads may require different limits.
-- Security defines protection for information and other assets. It includes people, physical premises, equipment, networks, applications, and data. It applies to structured records and unstructured information, such as financial reports and product designs. Protection levels can differ according to the sensitivity of the information, so a single general security statement may encompass several distinct requirements that need detailed analysis.
-- Access permissions identify which people or roles may use particular resources. Permissions may need definition at the level of individual rooms, folders, or records.
-- Backup and recovery specify how information is protected against loss and restored when necessary.
-- Archiving and retention establish how long information is kept, how it is stored, and how it is disposed of.
-- Robustness defines acceptable behaviour during unexpected conditions and arrangements for investigating and correcting problems.
-- Availability specifies when services must operate and how interruptions are communicated or managed.
-- Usability concerns learning, efficient task completion, remembering how to use the system, satisfaction, and errors.
-- Accessibility addresses barriers affecting people with cognitive, physical or motor, hearing, or visual disabilities.
-- Capacity and scalability define expected volumes of information, transactions, and users, together with the ability to accommodate growth.
+These gaps are questions rather than automatic proof of error. They may indicate missing requirements, incorrect models, unnecessary data, or activities outside the agreed scope. Investigation can also reveal reporting needs and changes that must remain consistent across related records.
 
-Leaving these requirements vague or addressing them late can cause disruption and expensive redesign.
+## Maintaining useful documentation
 
-For example, a performance requirement might allow eight seconds for a transaction under normal conditions and 15 seconds during peak demand. The stated conditions and limits provide a concrete basis for testing.
+Agile values working software more highly than comprehensive documentation, while retaining a role for useful records. Initial documentation can combine general and technical requirements, context and use case diagrams, a story backlog, non-functional constraints, and a data model. Shared constraints can be defined once and applied across development.
 
-User interface requirements describe interactions with software, including layouts, navigation, terminology, and presentation standards. They connect branding with accessibility and usability.
+Documentation also supports later enhancements, defect correction, and changing business needs. Code inspection and process observation can reveal how a solution works without explaining why it was designed that way. Requirements preserve motivations and priorities, while models preserve scope and business rules. Records need to be updated, or created where absent, to reflect the operational solution.
 
-Transition requirements address the move to the new solution. They include data migration and conversion, communication, documentation, training, continuity arrangements, and release planning. These needs extend beyond the features of the finished product.
+Documentation sufficient for an initial development iteration may be inadequate for later maintenance. Function, process, and data models can provide the broader view needed to assess proposed changes and understand their effects across the solution.
 
-## Discovering explicit and tacit knowledge
+A business requirements document (BRD) can bring relevant material together. Its usual components are:
 
-Elicitation is an active investigation. Stakeholders can explain much of their work, but they may struggle to describe unfamiliar possibilities, complex decisions, or actions performed automatically. Analysts help them visualise alternatives and distinguish business needs from preferences.
+- Business background, objectives, and scope.
+- Proposed process models, with existing processes where useful.
+- Context and use case diagrams.
+- A data model.
+- A requirements catalogue or user story backlog.
+- A glossary of agreed business terms.
 
-Workshops bring perspectives together and support discovery, conflict resolution, and prototype review. Interviews provide structured discussions of goals and operational needs. Existing documents, reports, forms, and screens reveal procedures, information requirements, and business rules. Their analysis also prompts questions about practices that may need to change.
+A glossary preserves precise business terminology while making it accessible to analysts and reviewers unfamiliar with a particular area. An existing organisational glossary can supply definitions for a project-specific version.
 
-Models and visualisations make relationships easier to examine. Process models describe activities, data models clarify information, and use case models represent interactions with a solution. Analysis of critical success factors connects performance measures with reporting needs.
-
-Scenario analysis follows a transaction through its steps, including exceptions and alternative outcomes. Storytelling explores experience that formal procedures may omit. Prototypes and wireframes allow stakeholders to examine possible screens, reports, and interactions, revealing missing requirements and misunderstandings.
-
-Explicit knowledge can be readily described. Tacit knowledge consists of skills, assumptions, and understanding that people use without fully articulating them. Staff may omit a procedure because it seems obvious, use terminology without explaining it, or make experienced judgements whose reasoning is difficult to reconstruct. An analyst's silence may be mistaken for understanding.
-
-Observation and shadowing reveal how work is actually performed. Protocol analysis asks a person to perform a task in steps while explaining each action. Repetition can expose details omitted initially. Role-play, scenarios, and prototypes help people examine unfamiliar situations. Decision tables can clarify the conditions behind complex judgements.
-
-Tacit knowledge also exists in organisational culture, informal networks, shared history, and communication norms. Stories about earlier projects may reveal useful lessons. Different teams may follow practices that do not appear in organisation-wide procedures. Staff may also offer an idealised account of operations, particularly if analysts are seen as management representatives. Working relationships and direct observation can support a fuller understanding.
-
-No single technique resolves every knowledge gap. Analysts combine methods, record what they learn, check their understanding, and share it with the project team.
-
-When an organisation enters a new business area, existing procedures may offer little guidance. Conceptual models, brainstorming, and prototypes can help stakeholders imagine possible operations. Cultural or language differences can also prevent shared understanding. Where ordinary discussion is insufficient, an extended study of working practices may be needed to uncover assumptions about communication and behaviour.
-
-## Developing clear requirements
-
-Initial discussions produce a mixture of problems, proposed features, and preferred solutions. A preliminary list captures these contributions and their sources without treating them as approved requirements. Entries may later become catalogue records, user stories, or models. User stories briefly describe capabilities sought by users. Review by another analyst can reveal questions missed during the original discussion.
-
-Analysis brings these varied perspectives into a coherent set. Grouping requirements by type, business area, activity, or use case makes gaps and relationships easier to detect. Models provide further checks for completeness and consistency.
-
-Each requirement needs examination for several qualities:
-
-- Atomicity: Each statement describes a distinct requirement. Creating, changing, and cancelling a booking are separate capabilities with potentially different priorities and acceptance criteria.
-- Relevance: The requirement supports business objectives, remains within scope, and addresses an underlying need rather than an unexplained symptom.
-- Feasibility: The requirement is technically achievable, acceptable to the business, and financially justified.
-- Consistency: It neither contradicts nor unnecessarily duplicates another requirement. Overlaps require consolidation or clearer separation.
-- Clarity: Precise language conveys the intended meaning without unexplained jargon or vague qualifications.
-- Conciseness: The statement stays focused, with detailed conditions recorded separately where appropriate.
-- Correctness: The statement accurately expresses what is required.
-- Testability: Defined conditions allow the team to establish whether the requirement has been fulfilled.
-- Traceability: Its source, relevant stakeholders, and necessary relationships can be identified.
-
-Technical feasibility includes whether available technology can support expected usage, security, and reliability. Business feasibility considers strategic alignment and acceptance within the organisational culture. Financial feasibility compares expected benefits with expenditure and available funding. A desirable feature can still be unsuitable if these conditions cannot be met.
-
-Conflicts may reflect different operational perspectives or competing interests. Analysts help negotiate agreement, using business objectives to assess alternatives. Unresolved decisions may require the product owner, sponsor, or another authorised body.
-
-Analysis also separates needs from proposed implementation. A request for printed delivery lists may express a need to identify expected deliveries within a stated period. Establishing that need leaves room to assess different ways of supplying the information. Similarly, inaccurate stock levels describe a problem whose cause may lie in people, processes, or software.
-
-Apparent conflicts also need investigation before judgement. Automatic calculation of stock reorder quantities and a request for manual adjustment could conflict, or they could describe a valid exception. Clarifying calculation rules, triggers, and the circumstances of an override establishes what is actually required. Such detail may belong in supporting models rather than an overloaded requirement statement.
-
-A shared glossary helps prevent misunderstandings when departments use different terms for the same concept or the same term for different concepts. Business staff and developers need to compare their interpretations, rather than assume agreement.
-
-The INVEST framework provides related checks for user stories: independent, negotiable, valuable, estimatable, small, and testable. A story needs enough definition to support discussion, planning, development, and acceptance without prematurely fixing every detail.
-
-Analysis can lead to acceptance, rewriting, merging, splitting, or further investigation. The required detail depends on the next use of the requirement, but ambiguity and unresolved conflict undermine readiness under any delivery approach.
-
-## Priorities and incremental delivery
-
-Priorities connect requirements with available time, resources, and business value. Simple categories can work if their meanings are agreed. MoSCoW distinguishes four levels for planning delivery.
-
-| Priority | Meaning |
-| --- | --- |
-| Must have | Essential to the current increment. Its absence makes that increment unacceptable. |
-| Should have | Required for the solution, but capable of short-term deferral to a later increment. |
-| Could have | Desirable, but the solution remains acceptable without it. |
-| Want to have, but will not have this time | Deferred for later consideration because of timing, dependencies, or future needs. |
-
-Requirements can be developed in slices. One approach applies elicitation, analysis, validation, documentation, and management to a selected subset before progressing to others. This avoids extensive early elaboration of requirements whose delivery is distant or uncertain.
-
-Another approach divides a complex requirement into scenarios. A frequent transaction path may be delivered before a rare exception where the business can accept that arrangement. Deferred cases may require agreed manual handling. Priorities and circumstances determine whether such treatment is suitable.
-
-Slicing changes the timing and scope of analysis without removing the need for clear requirements. Each increment still needs to fit the overall solution and its dependencies.
-
-Analysis can begin as soon as useful information is available. It need not wait for elicitation to finish, because questions uncovered during analysis help guide the next discussions. Lower-priority requirements can remain at an outline level until their delivery approaches.
-
-## Business rules
-
-Business rules govern permitted actions, decisions, and calculations. They may be explicit, embedded in software, or taken for granted by experienced staff. Requirements analysis makes these rules visible.
-
-Constraints define what is allowed or prohibited, such as an age restriction or a limit on simultaneous rentals. Clear statements can express action restrictions, while data models and definitions can represent information constraints.
-
-For data, a matrix can identify permitted creation, reading, updating, and deletion. This makes restrictions visible alongside the information structure. For actions, a precise statement of age, status, or another criterion may be sufficient.
-
-Operational guidance determines how decisions are made or transactions proceed. Identity checks, complaint handling, and commission calculations are examples. Process models, activity diagrams, decision tables, and matrices can express decision conditions. Formulae, structured English, and pseudocode can describe calculations.
-
-The chosen representation needs to expose the relevant conditions clearly enough for stakeholders to check them and for the solution to implement them consistently.
+Assumptions and decisions can be included when useful. The structure and depth depend on the project's needs. A coherent set of records gives stakeholders a shared basis for validating requirements, assessing change, and maintaining the solution.
