@@ -13,3 +13,4 @@ These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail
 - [Chapter 8: Decomposing Goal](Chapter%208%20-%20Decomposing%20Goal.md)
 - [Chapter 9: Prioritising the Work](Chapter%209%20-%20Prioritising%20the%20Work.md)
 - [Chapter 10: Deciding the Requirements Approach](Chapter%2010%20-%20Deciding%20the%20Requirements%20Approach.md)
+- Chapter 11 - Modelling Users and Personas
