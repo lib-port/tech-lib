@@ -11,4 +11,5 @@ These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail
 - [Chapter 6: Modelling the Business Context](Chapter%206%20-%20Modelling%20the%20Business%20Context.md)
 - [Chapter 7: Working with Stakeholders and Roles](Chapter%207%20-%20Working%20with%20Stakeholders%20and%20Roles.md)
 - [Chapter 8: Decomposing Goal](Chapter%208%20-%20Decomposing%20Goal.md)
-- [Chapter 9: Deciding the Requirements Approach](Chapter%209%20-%20Deciding%20the%20Requirements%20Approach.md)
+- [Chapter 9: Prioritising the Work](Chapter%209%20-%20Prioritising%20the%20Work.md)
+- [Chapter 10: Deciding the Requirements Approach](Chapter%2010%20-%20Deciding%20the%20Requirements%20Approach.md)
