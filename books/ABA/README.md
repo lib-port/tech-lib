@@ -17,3 +17,4 @@ These notes cover [Agile and Business Analysis](https://shop.bcs.org/page/detail
 - [Chapter 12: Modelling Stories and Scenarios](Chapter%2012%20-%20Modelling%20Stories%20and%20Scenarios.md)
 - [Chapter 13: Organising Tasks and Requirements](Chapter%2013%20-%20Organising%20Tasks%20and%20Requirements.md)
 - [Chapter 14: Estimating Agile Projects](Chapter%2014%20-%20Estimating%20Agile%20Projects.md)
+- [Chapter 15: Planning and Managing Iterations](Chapter%2015%20-%20Planning%20and%20Managing%20Iterations.md)
